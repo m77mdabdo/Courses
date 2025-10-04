@@ -14,6 +14,6 @@ class CourseStudentSeeder extends Seeder
     public function run(): void
     {
         //
-        CourseStudent::factory()->count(10)->create();
+        CourseStudent::factory()->count(30)->create();
     }
 }
